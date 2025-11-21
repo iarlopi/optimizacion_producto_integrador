@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>alaguatodos.com.mx - Tienda de Natación</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Al agua todos</h1>
+        <p class="tag">Ropa y equipo de natación</p>
+      </div>
+      <div class="actions">
+        <button id="cart-toggle" class="btn">Carrito (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#galeria">Galería</a>
+      <a href="#promos">Promociones</a>
+      <a href="#sobre">Sobre nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="inicio" class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h2>Equipo y ropa de natación de calidad</h2>
+          <p>Compra fácil, rápido y con envíos seguros.</p>
+          <a href="#productos" class="btn btn-primary">Ver catálogo</a>
+        </div>
+        <div class="hero-image">
+          <img src="img/hombre nadando estilo mariposa.jpg" alt="Natación" id="hero-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="promos" class="promos">
+      <h3>Promociones destacadas</h3>
+      <div class="promo-grid" id="promo-grid">
+        <!-- promos dynamic -->
+      </div>
+    </section>
+
+    <section id="productos" class="productos">
+      <h3>Catálogo de productos</h3>
+      <div class="filters">
+        <label>Buscar: <input id="search" placeholder="Buscar producto..."></label>
+        <label>Categoría:
+          <select id="category-filter">
+            <option value="">Todas</option>
+            <option value="traje">Trajes</option>
+            <option value="gorro">Gorros</option>
+            <option value="goggle">Goggles</option>
+            <option value="equipo">Equipo</option>
+            <option value="accesorio">Accesorio</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="product-grid" id="product-grid">
+        <!-- productos generados por JS -->
+      </div>
+    </section>
+
+    <section id="galeria" class="galeria">
+      <h3>Galería de imágenes</h3>
+      <div class="galeria-grid" id="gallery-grid">
+        <!-- 10 placeholders / imágenes permanentes renderizadas por .js -->
+      </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+      <h3>Sobre INTEGRADORA</h3>
+      <p>INTEGRADORA busca expandir su presencia en línea con la venta de su catálogo de ropa y equipo de natación. Ofrecemos productos para deportistas, clubes, entrenadores y familias.</p>
+      <ul>
+        <li>Misión, visión y valores: Calidad, confianza y servicio.</li>
+        <li>Envíos y devoluciones claras y seguras.</li>
+      </ul>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <h3>Contacto</h3>
+      <form id="contact-form">
+        <label>Nombre<input type="text" id="c-name" required></label>
+        <label>Email<input type="email" id="c-email" required></label>
+        <label>Mensaje<textarea id="c-msg" rows="4"></textarea></label>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <aside id="cart" class="cart">
+    <div class="cart-header">
+      <h4>Carrito</h4>
+      <button id="close-cart" class="btn">Cerrar</button>
+    </div>
+    <div id="cart-items" class="cart-items">
+      <!-- items -->
+    </div>
+    <div class="cart-footer">
+      <div class="totals">Total: $<span id="cart-total">0.00</span></div>
+      <button id="checkout" class="btn btn-primary">Realizar pedido</button>
+      <button id="clear-cart" class="btn">Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 alaguatodos.com.mx - INTEGRADORA</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
